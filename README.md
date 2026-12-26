@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0040-combination-sum-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -136,4 +137,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->

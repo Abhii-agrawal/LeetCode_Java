@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0076-minimum-window-substring) |
+| [0131-palindrome-partitioning](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0131-palindrome-partitioning) |
 | [0227-basic-calculator-ii](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0409-longest-palindrome) |
@@ -138,4 +139,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0040-combination-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0131-palindrome-partitioning) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0131-palindrome-partitioning](https://github.com/Abhii-agrawal/LeetCode_Java/tree/master/0131-palindrome-partitioning) |
 <!---LeetCode Topics End-->

@@ -16,28 +16,23 @@
 class Solution {
     public boolean isBalanced(TreeNode root) {
 
-        if(root==null) return true ;
+      if(root==null) return true ;
 
-        int lh = findH(root.left);
-        int rh = findH(root.right);// O(n)
-
-        if(Math.abs(lh-rh)>1) return false ;
-
-        boolean left = isBalanced(root.left); // O(n)
-        boolean right = isBalanced(root.right);
-        
-        if(!left || !right) return false ;
-
-        return true;
-
-
-        
+      return (dfsH(root) != -1);
     }
-    private int findH(TreeNode root){
-        if(root==null) return 0 ;
 
-        int lh = findH(root.left);
-        int rh = findH(root.right);
+
+    private int dfsH(TreeNode root ){
+
+        if(root == null) return 0;
+
+        int lh = dfsH(root.left);
+        if(lh==-1) return -1;
+
+        int rh = dfsH(root.right);
+        if(rh==-1) return -1;
+
+        if(Math.abs(lh-rh)>1) return -1;
 
         return 1+Math.max(lh,rh);
     }
